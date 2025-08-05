@@ -37,6 +37,4 @@ This was my **Database Management Systems (DBMS) Lab Project** during **3rd seme
   - Views (`ReservationDetails`)
   - Stored procedures (`AddPassenger`, `MakeReservation`, `BookTicket`)
 - `code files` – Fully working Python Tkinter application connected to the database
-- `README.md` – Documentation and project explanation
-git clone https://github.com/your-username/FlightReservationSystem.git
-cd FlightReservationSystem
+- `README.md`
